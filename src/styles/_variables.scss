@@ -1,0 +1,54 @@
+// Colors
+$primary-color: #0079bf;
+$primary-hover: #026aa7;
+$secondary-color: #5ba4cf;
+$background-color: #0079bf;
+$board-bg: #0079bf;
+$list-bg: #ebecf0;
+$card-bg: #ffffff;
+$text-primary: #172b4d;
+$text-secondary: #5e6c84;
+$text-light: #ffffff;
+$border-color: #dfe1e6;
+$shadow-color: rgba(9, 30, 66, 0.25);
+$overlay-bg: rgba(0, 0, 0, 0.5);
+$danger-color: #eb5a46;
+$danger-hover: #cf513d;
+$success-color: #61bd4f;
+
+// Spacing
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 12px;
+$spacing-lg: 16px;
+$spacing-xl: 24px;
+
+// Border radius
+$radius-sm: 3px;
+$radius-md: 6px;
+$radius-lg: 8px;
+
+// Font sizes
+$font-xs: 12px;
+$font-sm: 14px;
+$font-md: 16px;
+$font-lg: 18px;
+$font-xl: 20px;
+
+// Shadows
+$shadow-sm: 0 1px 0 $shadow-color;
+$shadow-md: 0 2px 4px $shadow-color;
+$shadow-lg: 0 8px 16px $shadow-color;
+
+// Transitions
+$transition-fast: 0.15s ease;
+$transition-normal: 0.2s ease;
+
+// Breakpoints
+$breakpoint-mobile: 480px;
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 1024px;
+
+// List dimensions
+$list-width: 272px;
+$list-max-height: calc(100vh - 180px);

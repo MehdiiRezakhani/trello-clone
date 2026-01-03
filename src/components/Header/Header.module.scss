@@ -1,0 +1,45 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.header {
+  background-color: rgba(0, 0, 0, 0.15);
+  padding: $spacing-sm $spacing-lg;
+  min-height: 48px;
+  @include flex-center;
+}
+
+.headerContent {
+  width: 100%;
+  max-width: 100%;
+}
+
+.title {
+  color: $text-light;
+  font-size: $font-lg;
+  font-weight: 700;
+  cursor: pointer;
+  padding: $spacing-xs $spacing-sm;
+  border-radius: $radius-sm;
+  display: inline-block;
+  @include hover-bg(rgba(255, 255, 255, 0.2));
+  
+  &:focus {
+    outline: 2px solid $text-light;
+    outline-offset: 2px;
+  }
+}
+
+.titleInput {
+  @include input-reset;
+  font-size: $font-lg;
+  font-weight: 700;
+  color: $text-primary;
+  background: $text-light;
+  padding: $spacing-xs $spacing-sm;
+  border-radius: $radius-sm;
+  min-width: 200px;
+  
+  &:focus {
+    box-shadow: inset 0 0 0 2px $primary-color;
+  }
+}

@@ -1,0 +1,89 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.addListBtn {
+  @include button-reset;
+  width: $list-width;
+  min-width: $list-width;
+  padding: $spacing-md;
+  background: rgba(255, 255, 255, 0.24);
+  color: $text-light;
+  font-size: $font-sm;
+  text-align: left;
+  border-radius: $radius-sm;
+  transition: background-color $transition-fast;
+  
+  &:hover {
+    background: rgba(255, 255, 255, 0.32);
+  }
+  
+  @include tablet {
+    width: 260px;
+    min-width: 260px;
+  }
+  
+  @include mobile {
+    width: 280px;
+    min-width: 280px;
+  }
+}
+
+.addListForm {
+  width: $list-width;
+  min-width: $list-width;
+  padding: $spacing-sm;
+  background: $list-bg;
+  border-radius: $radius-sm;
+  
+  @include tablet {
+    width: 260px;
+    min-width: 260px;
+  }
+  
+  @include mobile {
+    width: 280px;
+    min-width: 280px;
+  }
+}
+
+.input {
+  @include input-reset;
+  width: 100%;
+  padding: $spacing-sm;
+  font-size: $font-sm;
+  border: 2px solid $primary-color;
+  border-radius: $radius-sm;
+  background: $card-bg;
+  
+  &::placeholder {
+    color: $text-secondary;
+  }
+}
+
+.actions {
+  @include flex-between;
+  margin-top: $spacing-sm;
+  gap: $spacing-sm;
+}
+
+.submitBtn {
+  @include button-reset;
+  padding: $spacing-sm $spacing-md;
+  background: $primary-color;
+  color: $text-light;
+  font-size: $font-sm;
+  font-weight: 500;
+  border-radius: $radius-sm;
+  @include hover-bg($primary-hover);
+}
+
+.cancelBtn {
+  @include button-reset;
+  @include flex-center;
+  width: 32px;
+  height: 32px;
+  font-size: $font-xl;
+  color: $text-secondary;
+  border-radius: $radius-sm;
+  @include hover-bg(rgba(0, 0, 0, 0.1));
+}

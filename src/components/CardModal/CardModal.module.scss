@@ -1,0 +1,148 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.cardModal {
+  @include flex-column;
+  gap: $spacing-xl;
+}
+
+.section {
+  @include flex-column;
+  gap: $spacing-sm;
+}
+
+.label {
+  font-size: $font-xs;
+  font-weight: 600;
+  color: $text-secondary;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.cardTitle {
+  font-size: $font-md;
+  font-weight: 600;
+  color: $text-primary;
+  padding: $spacing-sm;
+  border-radius: $radius-sm;
+  cursor: pointer;
+  @include hover-bg(rgba(0, 0, 0, 0.05));
+  
+  &:focus {
+    outline: 2px solid $primary-color;
+    outline-offset: 2px;
+  }
+}
+
+.titleInput {
+  @include input-reset;
+  font-size: $font-md;
+  font-weight: 600;
+  color: $text-primary;
+  padding: $spacing-sm;
+  border: 2px solid $primary-color;
+  border-radius: $radius-sm;
+  background: $card-bg;
+}
+
+.commentForm {
+  @include flex-column;
+  gap: $spacing-sm;
+}
+
+.commentInput {
+  @include input-reset;
+  width: 100%;
+  min-height: 80px;
+  padding: $spacing-sm;
+  font-size: $font-sm;
+  border: 1px solid $border-color;
+  border-radius: $radius-sm;
+  resize: vertical;
+  
+  &:focus {
+    border-color: $primary-color;
+    box-shadow: 0 0 0 1px $primary-color;
+  }
+  
+  &::placeholder {
+    color: $text-secondary;
+  }
+}
+
+.addCommentBtn {
+  @include button-reset;
+  align-self: flex-start;
+  padding: $spacing-sm $spacing-md;
+  background: $primary-color;
+  color: $text-light;
+  font-size: $font-sm;
+  font-weight: 500;
+  border-radius: $radius-sm;
+  transition: background-color $transition-fast;
+  
+  &:hover:not(:disabled) {
+    background: $primary-hover;
+  }
+  
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.commentsList {
+  @include flex-column;
+  gap: $spacing-sm;
+  max-height: 300px;
+  overflow-y: auto;
+  @include custom-scrollbar;
+}
+
+.noComments {
+  color: $text-secondary;
+  font-size: $font-sm;
+  font-style: italic;
+  padding: $spacing-md;
+  text-align: center;
+}
+
+.comment {
+  background: #f4f5f7;
+  padding: $spacing-md;
+  border-radius: $radius-sm;
+}
+
+.commentText {
+  font-size: $font-sm;
+  color: $text-primary;
+  line-height: 1.5;
+  margin-bottom: $spacing-xs;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.commentDate {
+  font-size: $font-xs;
+  color: $text-secondary;
+}
+
+.actions {
+  padding-top: $spacing-md;
+  border-top: 1px solid $border-color;
+}
+
+.deleteBtn {
+  @include button-reset;
+  padding: $spacing-sm $spacing-md;
+  background: $danger-color;
+  color: $text-light;
+  font-size: $font-sm;
+  font-weight: 500;
+  border-radius: $radius-sm;
+  transition: background-color $transition-fast;
+  
+  &:hover {
+    background: $danger-hover;
+  }
+}

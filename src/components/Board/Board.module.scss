@@ -1,0 +1,28 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.board {
+  display: flex;
+  gap: $spacing-md;
+  padding: $spacing-lg;
+  min-height: calc(100vh - 48px);
+  overflow-x: auto;
+  overflow-y: hidden;
+  align-items: flex-start;
+  @include custom-scrollbar;
+  
+  @include mobile {
+    padding: $spacing-sm;
+    gap: $spacing-sm;
+  }
+}
+
+.dragOverlay {
+  background: $list-bg;
+  padding: $spacing-md;
+  border-radius: $radius-sm;
+  box-shadow: $shadow-lg;
+  font-weight: 600;
+  color: $text-primary;
+  opacity: 0.9;
+}

@@ -1,0 +1,150 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.list {
+  background: $list-bg;
+  border-radius: $radius-sm;
+  width: $list-width;
+  min-width: $list-width;
+  max-height: $list-max-height;
+  @include flex-column;
+  
+  @include tablet {
+    width: 260px;
+    min-width: 260px;
+  }
+  
+  @include mobile {
+    width: 280px;
+    min-width: 280px;
+  }
+}
+
+.header {
+  @include flex-between;
+  padding: $spacing-sm;
+  cursor: grab;
+  
+  &:active {
+    cursor: grabbing;
+  }
+}
+
+.title {
+  font-size: $font-sm;
+  font-weight: 600;
+  color: $text-primary;
+  flex: 1;
+  padding: $spacing-xs;
+  cursor: pointer;
+  border-radius: $radius-sm;
+  @include hover-bg(rgba(0, 0, 0, 0.05));
+  
+  &:focus {
+    outline: 2px solid $primary-color;
+    outline-offset: 2px;
+  }
+}
+
+.titleInput {
+  @include input-reset;
+  flex: 1;
+  font-size: $font-sm;
+  font-weight: 600;
+  color: $text-primary;
+  padding: $spacing-xs;
+  border: 2px solid $primary-color;
+  border-radius: $radius-sm;
+  background: $card-bg;
+}
+
+.deleteBtn {
+  @include button-reset;
+  @include flex-center;
+  width: 28px;
+  height: 28px;
+  border-radius: $radius-sm;
+  font-size: $font-xl;
+  color: $text-secondary;
+  @include hover-bg(rgba(0, 0, 0, 0.1));
+  
+  &:hover {
+    color: $danger-color;
+  }
+}
+
+.cards {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0 $spacing-sm;
+  min-height: 10px;
+  @include custom-scrollbar;
+}
+
+.addCardBtn {
+  @include button-reset;
+  width: 100%;
+  padding: $spacing-sm;
+  text-align: left;
+  color: $text-secondary;
+  font-size: $font-sm;
+  border-radius: 0 0 $radius-sm $radius-sm;
+  @include hover-bg(rgba(0, 0, 0, 0.05));
+  
+  &:hover {
+    color: $text-primary;
+  }
+}
+
+.addCardForm {
+  padding: $spacing-sm;
+}
+
+.cardInput {
+  @include input-reset;
+  width: 100%;
+  min-height: 60px;
+  padding: $spacing-sm;
+  font-size: $font-sm;
+  border: none;
+  border-radius: $radius-sm;
+  background: $card-bg;
+  box-shadow: $shadow-sm;
+  resize: none;
+  
+  &:focus {
+    box-shadow: inset 0 0 0 2px $primary-color;
+  }
+  
+  &::placeholder {
+    color: $text-secondary;
+  }
+}
+
+.addCardActions {
+  @include flex-between;
+  margin-top: $spacing-sm;
+  gap: $spacing-sm;
+}
+
+.addBtn {
+  @include button-reset;
+  padding: $spacing-sm $spacing-md;
+  background: $primary-color;
+  color: $text-light;
+  font-size: $font-sm;
+  font-weight: 500;
+  border-radius: $radius-sm;
+  @include hover-bg($primary-hover);
+}
+
+.cancelBtn {
+  @include button-reset;
+  @include flex-center;
+  width: 32px;
+  height: 32px;
+  font-size: $font-xl;
+  color: $text-secondary;
+  border-radius: $radius-sm;
+  @include hover-bg(rgba(0, 0, 0, 0.1));
+}
